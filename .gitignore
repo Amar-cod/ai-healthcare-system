@@ -1,0 +1,154 @@
+# ==========================================
+# AI-HEALTHCARE SYSTEM - Root .gitignore
+# Full-stack: React Native/Expo + Node.js/Express
+# ==========================================
+
+# ==========================================
+# DEPENDENCIES
+# ==========================================
+# Never commit node_modules - too large, can be reinstalled from package.json
+node_modules/
+**/node_modules/
+
+# Lock files for consistency (optional: uncomment to track)
+# package-lock.json  # Uncomment if you want to track this
+# yarn.lock          # Uncomment if you want to track this
+
+# npm debug logs
+npm-debug.log*
+npm-debug.log*.*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# ==========================================
+# ENVIRONMENT & SECRETS
+# ==========================================
+# Never commit .env files - they contain API keys, DB passwords, JWT secrets, etc.
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.production.build
+.env.*.example.local
+
+# ==========================================
+# EXPO (React Native Frontend)
+# ==========================================
+# .expo folder contains Expo Go session data and generated files
+.expo/
+.expo-shared/
+
+# Build outputs from Expo
+dist/
+build/
+
+# eas.json local overrides
+eas.json.local
+
+# ==========================================
+# VS CODE & IDE
+# ==========================================
+# VS Code workspace settings and extensions
+.vscode/
+*.code-workspace
+.vscode-test/
+
+# JetBrains IDEs (.idea for WebStorm, IntelliJ, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Other editors
+.sublime-workspace
+.sublime-project
+.DS_Store
+*.sublime-settings
+
+# ==========================================
+# OS & SYSTEM FILES
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+
+# Linux
+.directory
+
+# ==========================================
+# LOGS & CACHE
+# ==========================================
+# App logs
+logs/
+*.log
+*.log.*
+
+# Cache directories
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+dist/
+build/
+
+# Testing
+coverage/
+.nyc_output/
+
+# ==========================================
+# BUILD ARTIFACTS
+# ==========================================
+# TypeScript
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# Backend build outputs
+dist/
+build/
+out/
+
+# ==========================================
+# MISC
+# ==========================================
+# Package manager specifics
+pnpm-lock.yaml
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*~
+*.swp
+*.swo
+
+# Node processes
+.env.pid
+
+# ==========================================
+# OPTIONAL: Uncomment as needed
+# ==========================================
+
+# If using Firebase
+# .firebase/
+# .firebaserc
+
+# If using Heroku
+# .env.production
+
+# If using git patches
+# *.patch
+
+# Specific to monorepo
+# dist/
+# build/
